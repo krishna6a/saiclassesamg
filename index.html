@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova - Explore Beyond</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #080817;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: rgba(255,255,255,0.03);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 8vw, 85px);
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, #a78bfa, #38bdf8);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 19px;
+            max-width: 600px;
+            line-height: 1.7;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #7c3aed, #2563eb);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 25px #7c3aed;
+        }
+
+        .features {
+            padding: 70px 8%;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            padding: 35px 25px;
+            border: 1px solid #29294b;
+            border-radius: 18px;
+            background: #111127;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #8b5cf6;
+            box-shadow: 0 10px 30px #7c3aed22;
+        }
+
+        .card h3 {
+            color: #a78bfa;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #aaa;
+            line-height: 1.6;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #777;
+            border-top: 1px solid #222;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NOVA.</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Explore Beyond.</h1>
+
+        <p>
+            Welcome to Nova, a place where creativity meets technology.
+            Discover new ideas, explore possibilities and create something amazing.
+        </p>
+
+        <button class="btn" onclick="explore()">
+            Get Started →
+        </button>
+    </section>
+
+    <section class="features" id="features">
+        <h2>What We Offer</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🚀 Innovation</h3>
+                <p>Discover creative ideas and bring your imagination to life.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎨 Creativity</h3>
+                <p>Experience beautiful designs and modern digital experiences.</p>
+            </div>
+
+            <div class="card">
+                <h3>⚡ Performance</h3>
+                <p>Enjoy a fast, smooth and responsive website experience.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="features" id="about">
+        <h2>About Nova</h2>
+        <p style="color:#aaa; max-width:600px; margin:auto; line-height:1.8;">
+            Nova is a fictional digital brand designed to demonstrate
+            modern web development using HTML, CSS and JavaScript.
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Nova. All rights reserved.
+    </footer>
+
+    <script>
+        function explore() {
+            alert("Welcome to Nova! 🚀");
+            document.getElementById("features")
+                .scrollIntoView({ behavior: "smooth" });
+        }
+    </script>
+
+</body>
+</html>
