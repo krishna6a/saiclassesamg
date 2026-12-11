@@ -1,0 +1,22 @@
+:root{--g1:#FFFFFF;--g2:#FFEDD5;--g3:#FDBA74;--paper:#FFFFFF;--soft:#FFF7ED;--ink:#2B1B10;--muted:#6B5646;--line:#FDE0C5;--accent:#C2410C;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--g1:#17120D;--g2:#2A1A0C;--g3:#6B3510;--paper:#17120D;--soft:#201810;--ink:#F6EDE2;--muted:#B5A595;--line:#35291C;--accent:#FB923C;color-scheme:dark}}
+:root[data-theme="dark"]{--g1:#17120D;--g2:#2A1A0C;--g3:#6B3510;--paper:#17120D;--soft:#201810;--ink:#F6EDE2;--muted:#B5A595;--line:#35291C;--accent:#FB923C;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{background:var(--paper);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:60}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.rv.v{opacity:1;transform:none}
+.pg{animation:pg .4s ease}@keyframes pg{from{opacity:0;transform:translateY(8px)}}
+.slide{display:none}.slide.on{display:block}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+/* Orange theme · solid colours */
+.g-hero{background:var(--paper)}
+.g-soft{background:var(--soft)}
+.g-orange{background:#EA580C}
+.eyebrow{display:flex;align-items:center;gap:.6rem;font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:2rem;height:3px;border-radius:2px;background:#F97316}
+.g-orange .eyebrow{color:#FFEDD5}.g-orange .eyebrow::before{background:#fff}
+.chip{position:absolute;display:grid;width:3.5rem;height:3.5rem;place-items:center;border-radius:1rem;background:#F97316;color:#fff;font:600 1.05rem Fraunces,Georgia,serif;box-shadow:0 8px 18px rgba(249,115,22,.35)}
+.blink{background:#EA580C;color:#fff;animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{background:#fff;color:#EA580C}}

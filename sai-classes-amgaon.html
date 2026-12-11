@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sai Classes Amgaon – Quality Coaching Institute</title>
+<meta name="description" content="Sai Classes Amgaon – coaching institute offering concept-based learning, experienced faculty and personal attention. Admissions open.">
+<meta property="og:title" content="Sai Classes Amgaon">
+<meta property="og:description" content="Building Bright Futures Through Quality Education.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Sai Classes Amgaon","address":{"@type":"PostalAddress","addressLocality":"Amgaon"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{
+ colors:{orange:{50:'#FFF7ED',100:'#FFEDD5',200:'#FED7AA',300:'#FDBA74',400:'#FB923C',500:'#F97316',600:'#EA580C',700:'#C2410C'},paper:'var(--paper)',soft:'var(--soft)',ink:'var(--ink)',muted:'var(--muted)',line:'var(--line)',accent:'var(--accent)'},
+ fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],serif:['Fraunces','Georgia','serif']}}}}
+
+</script>
+<style>
+:root{--g1:#FFFFFF;--g2:#FFEDD5;--g3:#FDBA74;--paper:#FFFFFF;--soft:#FFF7ED;--ink:#2B1B10;--muted:#6B5646;--line:#FDE0C5;--accent:#C2410C;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--g1:#17120D;--g2:#2A1A0C;--g3:#6B3510;--paper:#17120D;--soft:#201810;--ink:#F6EDE2;--muted:#B5A595;--line:#35291C;--accent:#FB923C;color-scheme:dark}}
+:root[data-theme="dark"]{--g1:#17120D;--g2:#2A1A0C;--g3:#6B3510;--paper:#17120D;--soft:#201810;--ink:#F6EDE2;--muted:#B5A595;--line:#35291C;--accent:#FB923C;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
+body{background:var(--paper);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:60}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.rv.v{opacity:1;transform:none}
+.pg{animation:pg .4s ease}@keyframes pg{from{opacity:0;transform:translateY(8px)}}
+.slide{display:none}.slide.on{display:block}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+/* Orange theme · solid colours */
+.g-hero{background:var(--paper)}
+.g-soft{background:var(--soft)}
+.g-orange{background:#EA580C}
+.eyebrow{display:flex;align-items:center;gap:.6rem;font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:2rem;height:3px;border-radius:2px;background:#F97316}
+.g-orange .eyebrow{color:#FFEDD5}.g-orange .eyebrow::before{background:#fff}
+.chip{position:absolute;display:grid;width:3.5rem;height:3.5rem;place-items:center;border-radius:1rem;background:#F97316;color:#fff;font:600 1.05rem Fraunces,Georgia,serif;box-shadow:0 8px 18px rgba(249,115,22,.35)}
+.blink{background:#EA580C;color:#fff;animation:blink 1.2s steps(1) infinite}
+@keyframes blink{50%{background:#fff;color:#EA580C}}
+
+</style>
+</head>
+<body class="font-sans text-ink antialiased">
+<div id="nav-root"></div>
+<main id="app"></main>
+<div id="footer-root"></div>
+<a id="wa" href="#contact" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed right-4 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-2xl text-white shadow-lg" style="bottom:calc(16px + env(safe-area-inset-bottom,0px))">💬</a>
+<div id="lb" role="dialog" aria-label="Photo viewer" class="fixed inset-0 z-50 hidden place-items-center bg-black/90 p-5"><img alt="" class="max-h-[90vh] max-w-full rounded-xl"></div>
+<script>
+/* ══════ MODULE 1 · CONFIG – edit institute content here only ══════ */
+const CONFIG={
+ name:"Sai Classes Amgaon",
+ phone:"+91 9356796717",          // e.g. "+91 XXXXX XXXXX"
+ whatsapp:"919356796717",       // digits with country code, e.g. "91XXXXXXXXXX"
+ email:"saiclassesamg@gmail.com",address:"Sai Classes, Behind Khandelwal Jwellers Vasant Nagar Amgaon.",hours:" 7:00 am - 7:00 pm",mapEmbedUrl:"https://maps.app.goo.gl/A77HMzp3xFEFyGk27?g_st=atm",
+ social:[{name:"Instagram",url:"https://www.instagram.com/saiclassesamg?knvt=MTVuNGlhZnA2d2pxaA=="},{name:"Facebook",url:"https://www.facebook.com/share/1EatDCeCQ3/"}],         // [{name:"Instagram",url:"https://…"}]
+ courses:[
+  {"name": "11th + 12th Science", "cls": "State Board - 11th + 12th", "subjects": "Mathematics, Physics", "desc": "Complete Board preparation with important questions, practice papers and CET guidance."},
+  {"name": "8th State Board", "cls": "State Board - 8th", "subjects": "Mathematics, Science", "desc": "Easy concept learning with regular practice and strong base for 9th & 10th."},
+  {"name": "9th State Board", "cls": "State Board - 9th", "subjects": "Mathematics, Science", "desc": "Board focused preparation with daily practice, tests and doubt clearing sessions."},
+  {"name": "10th State Board", "cls": "State Board - 10th", "subjects": "Mathematics, Science", "desc": "10th Board exam special batch with paper pattern, mock tests and scoring tricks."},
+  {"name": "8th CBSE", "cls": "CBSE - 8th", "subjects": "Mathematics, Science", "desc": "NCERT based learning with concept clarity and Olympiad foundation."},
+  {"name": "9th CBSE", "cls": "CBSE - 9th", "subjects": "Mathematics, Science", "desc": "Complete NCERT + Board preparation with regular tests and personal attention."},
+  {"name": "10th CBSE", "cls": "CBSE - 10th", "subjects": "Mathematics, Science", "desc": "10th Board special batch with sample papers, mock tests and time management."},
+  {"name": "5th CBSE - All Subjects", "cls": "CBSE - 5th", "subjects": "All Subjects", "desc": "All subjects with school homework support and strong basics in fun learning way."},
+  {"name": "6th CBSE - All Subjects", "cls": "CBSE - 6th", "subjects": "All Subjects", "desc": "All subjects covered with concept clarity, daily practice and Navodaya base."},
+  {"name": "7th CBSE - All Subjects", "cls": "CBSE - 7th", "subjects": "All Subjects", "desc": "All subjects with strong foundation for 8th, scholarship and competitive exams."},
+  {"name": "Navodaya Entrance Examination", "cls": "Entrance Exam", "subjects": "Maths, Mental Ability, Language", "desc": "Complete JNVST preparation with mock tests, practice papers and expert guidance."},
+  {"name": "Scholarship Examination - Class 4", "cls": "Scholarship Exam - Class 4", "subjects": "Maths, English, Marathi, Intelligence Test", "desc": "Special batch for Class 4 Scholarship with previous papers and regular tests."},
+  {"name": "Scholarship Examination - Class 7", "cls": "Scholarship Exam - Class 7", "subjects": "Maths, English, Marathi, Intelligence Test", "desc": "Special batch for Class 7 Scholarship with smart tricks and mock tests."},
+  {"name": "MHT-CET Crash Course", "cls": "Crash Course", "subjects": "Physics, Chemistry, Maths", "desc": "Fast-track MHT-CET preparation with important questions, mock tests and time management tricks."}
+ ],
+ faculty:[   // {name,subject,qualification,experience,bio?,photo?}
+  {"name": "Varun Agrawal", "subject": "Physics & Mathematics", "qualification": "M.Sc. (Physics), B.Ed.", "experience": "27 Years", "photo": "https://lh3.googleusercontent.com/d/1lnWydhYUFLajMdL2jZK5ypBEf-HFkghj"},
+  {"name": "Rajesh Katre", "subject": "Biology", "qualification": "M.Sc. (Botany), B.Ed.", "experience": "14 Years",  "photo": "https://lh3.googleusercontent.com/d/1wAyQoYb3Z8LRh0B_sX3CoVFsCA6moGje"},
+  {"name": "Sanjay Roy", "subject": "Chemistry", "qualification": "M.Sc., B.Ed., SET, Ph.D. (App.)", "experience": "14 Years", "photo": "https://lh3.googleusercontent.com/d/1kiYWmy2Ec1ui9LdzlruFZCRVCXjsY_bh"},
+  {"name": "Sneha Sevakram Patle", "subject": "English", "qualification": "B.Sc. Agriculture (Hons.), MBA (Finance & Business Analytics)", "experience": "4 Years"},
+  {"name": "Sudhanshu Arun Ther", "subject": "Mathematics", "qualification": "M.Sc. (Physics)", "experience": "1 Year"},
+  {"name": "Damini Harishkumar Patle", "subject": "Science", "qualification": "M.Sc. (Botany)", "experience": "2 Years"},
+  {"name": "Shital Noharsingh Maskare", "subject": "Mathematics", "qualification": "M.Sc. (Mathematics), B.Ed.", "experience": "4 Years"},
+  {"name": "Poornima Dahare", "subject": "Mathematics", "qualification": "B.Sc. (Mathematics), M.Sc. (Mathematics), B.Ed. (Mathematics)", "experience": "3 Years"},
+  {"name": "Arshi Ahemad Sheikh", "subject": "Social Studies & Science", "qualification": "B.Sc. Graduate", "experience": "2 Years"},
+  {"name": "Sudhir Upadhyay", "subject": "Mathematics", "qualification": "M.Sc. (Physics), B.Ed.", "experience": "8 Years"},
+  {"name": "Saurav Mahendra Rahulkar", "subject": "Science", "qualification": "B.Sc. (Physics, Chemistry & Mathematics)", "experience": "3 Years"}
+ ],
+ results:[],        // {title,detail} – verified only
+ testimonials:[
+  {"name": "Prachi Bopche", "course": "12th Board", "date": "2025-08-14", "review": "Sai Classes is the best class for education. In this class teacher teaches very best. Teacher cleared students all doubts and provide notes and various question papers. They take test also. Really Sai class is best.", "photo": ""},
+  {"name": "Khushbu Nagpure", "course": "10th CBSE", "date": "2026-09-02", "review": "My experience was very nice! I liked the environment there and teachers who not only teach us but also guided us and share their knowledge and experience with us! Overall it was nice experience!!!!", "photo": ""},
+  {"name": "Krishna Agrawal", "course": "10th CBSE", "date": "2019-05-06", "review": "My experience at Sai Coaching Classes has been extremely positive. I would highly recommend this coaching center to anyone looking to excel in their exams. The dedication and expertise of the faculty, combined with the supportive environment, make it an ideal place for students.", "photo": ""},
+  {"name": "Soham Matale", "course": "12th Board", "date": "2024-10-05", "review": "Classes on regular basis, Syllabus completion on time, Regular minor and major test after chapter completion. Overall, my experience of coaching classes has been a positive one. It has only helped me in my academics.... Best for MH CET and Boards preparation...", "photo": ""},
+  {"name": "Sakshram Mendhe", "course": "12th Board", "date": "2026-11-11", "review": "SAI Classes results and student performances look very impressive. The teacher's guidance, regular practice, and supportive environment help students achieve good marks. Especially for Maths and Physics, the coaching appears to be very effective. It can be a motivating institute for students who are willing to work hard.", "photo": ""}
+ ],   // approved only: {name,course,date:"YYYY-MM-DD",review,photo?}
+ showSample:false,   // TRUE = preview layout with the sample entries below. Set to false before launch.
+ sampleTestimonials:[   // SAMPLE DATA ONLY – not genuine; delete once real testimonials are added
+  {"name": "Prachi Bopche", "course": "12th Board", "date": "2025-08-14", "review": "Sai Classes is the best class for education. In this class teacher teaches very best. Teacher cleared students all doubts and provide notes and various question papers. They take test also. Really Sai class is best.", "photo": ""},
+  {"name": "Khushbu Nagpure", "course": "10th CBSE", "date": "2026-09-02", "review": "My experience was very nice! I liked the environment there and teachers who not only teach us but also guided us and share their knowledge and experience with us! Overall it was nice experience!!!!", "photo": ""},
+  {"name": "Krishna Agrawal", "course": "10th CBSE", "date": "2019-05-06", "review": "My experience at Sai Coaching Classes has been extremely positive. I would highly recommend this coaching center to anyone looking to excel in their exams. The dedication and expertise of the faculty, combined with the supportive environment, make it an ideal place for students.", "photo": ""},
+  {"name": "Soham Matale", "course": "12th Board", "date": "2026-10-05", "review": "Classes on regular basis, Syllabus completion on time, Regular minor and major test after chapter completion. Overall, my experience of coaching classes has been a positive one. It has only helped me in my academics.... Best for MH CET and Boards preparation...", "photo": ""},
+  {"name": "Sakshram Mendhe", "course": "12th Board", "date": "2026-11-11", "review": "SAI Classes results and student performances look very impressive. The teacher's guidance, regular practice, and supportive environment help students achieve good marks. Especially for Maths and Physics, the coaching appears to be very effective. It can be a motivating institute for students who are willing to work hard.", "photo": ""}
+ ],
+ gallery:[]         // {src,alt}
+};
+const NAV=[["home","Home"],["about","About"],["courses","Courses"],["faculty","Faculty"],["results","Results"],["gallery","Gallery"],["contact","Contact"]];
+const WHY=[["Experienced Faculty","Dedicated teachers who guide every student."],["Personal Attention","Individual focus on each learner’s needs."],["Concept-Based Learning","Understanding ideas, not just memorising."],["Regular Tests","Frequent assessments to track progress."],["Student-Focused Teaching","Methods built around how students learn."],["Supportive Environment","A disciplined, encouraging classroom."]];
+
+</script>
+<script>
+/* ══════ MODULE 2 · UTILS ══════ */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tel=CONFIG.phone.replace(/[^\d+]/g,""),waUrl=CONFIG.whatsapp?`https://wa.me/${CONFIG.whatsapp}`:"";
+
+</script>
+<script>
+/* ══════ MODULE 3 · UI COMPONENTS (reusable, Tailwind-styled) ══════ */
+const UI={
+ btn:(label,href,v="primary",x="")=>`<a href="${href}" class="inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition hover:-translate-y-0.5 ${v==="primary"?"bg-orange-600 hover:bg-orange-700 text-white shadow-md shadow-orange-500/30 hover:shadow-lg":"border border-line text-ink hover:border-orange-600 hover:text-accent"} ${x}">${label}</a>`,
+ card:(inner,x="")=>`<div class="rv rounded-2xl border border-t-4 border-line border-t-orange-500 bg-paper p-6 transition hover:-translate-y-1 hover:shadow-xl hover:shadow-orange-500/20 ${x}">${inner}</div>`,
+ tag:t=>`<span class="mb-3 inline-block rounded-full bg-orange-600 px-3 py-1 text-xs font-medium text-white">${esc(t)}</span>`,
+ note:t=>`<p class="rounded-xl border-l-4 border-orange-500 bg-soft px-4 py-3 text-[15px] text-muted">${t}</p>`,
+ ph:(t,x="")=>`<div role="img" aria-label="${esc(t)}" class="grid place-items-center rounded-3xl border border-dashed border-orange-500/50 bg-soft p-6 text-center text-[15px] text-muted ${x}">${t}</div>`,
+ section:(eyebrow,title,inner,alt=false,id="")=>`<section ${id?`id="${id}"`:""} class="${alt?"g-soft":""} py-16 md:py-24"><div class="mx-auto max-w-6xl px-5"><p class="eyebrow">${eyebrow}</p><h2 class="mt-2 mb-10 text-3xl md:text-4xl">${title}</h2>${inner}</div></section>`,
+ grid:i=>`<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">${i}</div>`,
+ pageHead:t=>`<div class="g-orange text-white"><div class="mx-auto max-w-6xl px-5 py-5"><p class="eyebrow">Sai Classes Amgaon</p><h1 class="mt-2 text-4xl text-white md:text-5xl">${t}</h1></div></div>`
+};
+
+</script>
+<script>
+/* ══════ MODULE 4 · LAYOUT (navbar, footer) ══════ */
+const Layout={
+ navbar:()=>`<header class="sticky z-40 border-b border-line bg-paper shadow-sm" style="top:env(safe-area-inset-top,0px)"><div class="mx-auto flex h-16 max-w-6xl items-center gap-3 px-5">
+ <a href="#home" class="flex items-center gap-2.5"><span class="grid h-10 w-10 place-items-center rounded-xl bg-orange-500 font-serif text-sm font-semibold text-white">SC</span><span class="font-serif text-lg font-semibold sm:text-xl">${CONFIG.name}</span></a>
+ <div class="ml-auto flex items-center gap-3">
+ <a data-call href="#contact" aria-label="Call us" class="hidden h-10 w-10 place-items-center rounded-full bg-orange-600 text-white sm:grid">📞</a>
+ <a href="#enquire" class="blink rounded-full border-2 border-orange-600 px-4 py-2 text-xs font-bold uppercase tracking-wide sm:text-sm">Admission Open</a>
+ <button id="burger" aria-label="Menu" aria-expanded="false" class="grid h-11 w-11 place-items-center rounded-lg text-2xl lg:hidden">☰</button></div></div>
+ <nav id="menu" class="hidden border-t border-line lg:block" aria-label="Main"><div class="mx-auto flex max-w-6xl flex-col px-5 lg:flex-row lg:justify-between">
+ ${NAV.map(([h,l])=>`<a data-nav="${h}" href="#${h}" class="border-b-2 border-transparent px-1 py-3 text-sm font-medium transition hover:text-accent">${l}</a>`).join("")}</div></nav></header>`,
+ footer:()=>`<footer class="g-orange text-white"><div class="mx-auto max-w-6xl px-5 py-14"><div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+ <div><h3 class="text-xl text-white">${CONFIG.name}</h3><p class="mt-3 text-[15px] text-orange-50">Quality coaching with concept-based learning and personal attention.</p></div>
+ <div><h3 class="text-base text-white">Quick Links</h3><ul class="mt-3 space-y-1.5 text-[15px] text-orange-50">${NAV.map(([h,l])=>`<li><a class="hover:text-white hover:underline" href="#${h}">${l}</a></li>`).join("")}<li><a class="hover:text-white hover:underline" href="#privacy">Privacy Policy</a></li></ul></div>
+ <div><h3 class="text-base text-white">Courses</h3><ul class="mt-3 space-y-1.5 text-[15px] text-orange-50">${CONFIG.courses.slice(0,10).map(c=>`<li><a class="hover:text-white hover:underline" href="#courses">${esc(c.name)}</a></li>`).join("")}</ul></div>
+ <div><h3 class="text-base text-white">Contact</h3><div class="mt-3 space-y-1.5 text-[15px] text-orange-50">${CONFIG.address?`<p>${esc(CONFIG.address)}</p>`:""}${CONFIG.phone?`<a class="block hover:text-white hover:underline" href="tel:${tel}">${esc(CONFIG.phone)}</a>`:"<p>Contact details to be added.</p>"}${CONFIG.social.map(s=>`<a class="block hover:text-white hover:underline" target="_blank" rel="noopener" href="${esc(s.url)}">${esc(s.name)}</a>`).join("")}</div></div></div>
+ <p class="mt-10 border-t border-white/30 pt-6 text-xs text-orange-50">© 2026 Sai Classes Amgaon. All Rights Reserved.</p></div></footer>`
+};
+
+</script>
+<script>
+/* ══════ MODULE 5 · SECTIONS (built from UI components) ══════ */
+const S={
+ hero:()=>`<section class="g-hero py-16 md:py-24"><div class="mx-auto grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2">
+ <div><p class="eyebrow">Admissions Open</p>
+ <h1 class="mt-4 text-4xl leading-tight md:text-6xl">Together We Will Make The <span class="text-accent"> Difference</span></h1>
+ <p class="mt-5 max-w-md text-lg text-muted">Learn, Grow and Achieve Your Academic Goals with Sai Classes Amgaon.</p>
+ <div class="mt-8 flex flex-wrap gap-3">${UI.btn("Explore Courses","#courses")}${UI.btn("Enquire Now","#enquire","outline")}</div></div>
+ <div class="relative">${UI.ph("assets/images/Varun Agrawal final.jpg","min-h-[320px]")}<span class="chip -left-2 top-6 -rotate-6">ABC</span><span class="chip -right-2 top-24 rotate-6">123</span><span class="chip bottom-6 left-8 rotate-3">★</span></div></div></section>`,
+ why:()=>UI.section("Why Choose Us","Why Sai Classes?",UI.grid(WHY.map((w,i)=>UI.card(`<span class="grid h-12 w-12 place-items-center rounded-xl bg-orange-500 text-xl shadow-md shadow-orange-500/30">${["📚","✏️","💡","📝","🎯","🌱"][i]}</span><h3 class="mt-3 text-xl">${w[0]}</h3><p class="mt-1 text-[15px] text-muted">${w[1]}</p>`)).join("")),true),
+ about:()=>UI.section("About","Learning that puts the student first",`<div class="grid items-center gap-10 md:grid-cols-2">${UI.ph("Sanjay Roy.jpg","min-h-[240px]")}<div class="space-y-4 text-muted"><p>Sai Classes Amgaon is a coaching institute focused on concept-based learning, student development and academic excellence.</p>${UI.note("Placeholder text – the institute’s own introduction, philosophy and objectives will replace this.")}${UI.btn("Read More","#about")}</div></div>`),
+ courseCard:c=>UI.card(`${UI.tag(c.cls)}<h3 class="text-xl">${esc(c.name)}</h3><p class="mt-2 text-sm"><span class="font-semibold">Subjects:</span> <span class="text-muted">${esc(c.subjects)}</span></p><p class="mt-1 text-[15px] text-muted">${esc(c.desc)}</p><div class="mt-5 flex flex-wrap gap-2">${UI.btn("View Details","#courses","outline","!px-4 !py-2")}${UI.btn("Enquire","#enquire","primary","!px-4 !py-2").replace("<a ",`<a data-course="${esc(c.name)}" `)}</div>`),
+ courses:n=>UI.section("Courses","Courses &amp; Batches",UI.grid(CONFIG.courses.slice(0,n).map(S.courseCard).join("")),true),
+ faculty:(n)=>{const e=UI.card(`${UI.ph("👤 Photo","min-h-[140px] !rounded-xl")}<h3 class="mt-4 text-xl">Teacher name</h3><span class="mt-1 block text-xs font-medium text-accent">Subject specialisation</span><p class="mt-2 text-[15px] text-muted">Qualification · Experience · Short introduction – to be supplied.</p>`);
+  return UI.grid(CONFIG.faculty.length?CONFIG.faculty.slice(0,n||99).map(f=>UI.card(`${f.photo?`<img loading="lazy" src="${esc(f.photo)}" alt="${esc(f.name)}" class="mb-4 aspect-square w-full rounded-xl object-cover">`:`<div class="mb-4 grid h-20 w-20 place-items-center rounded-2xl bg-orange-500 font-serif text-2xl text-white shadow-md shadow-orange-500/30">${esc(f.name.split(" ").map(w=>w[0]).slice(0,2).join(""))}</div>`}<h3 class="text-xl">${esc(f.name)}</h3><span class="block text-xs font-medium text-accent">${esc(f.subject)}</span><p class="mt-2 text-sm font-medium">${esc(f.qualification)} · ${esc(f.experience)}</p>${f.bio?`<p class="mt-1 text-[15px] text-muted">${esc(f.bio)}</p>`:""}`)).join(""):e+e+e)},
+ results:()=>CONFIG.results.length?UI.grid(CONFIG.results.map(r=>UI.card(`<h3 class="text-xl">${esc(r.title)}</h3><p class="mt-1 text-[15px] text-muted">${esc(r.detail)}</p>`)).join("")):UI.note("Verified results, toppers, success stories and milestones will appear here once supplied by the institute. No results are shown until then."),
+ testimonials:()=>{const real=CONFIG.testimonials,smp=!real.length&&CONFIG.showSample,T=real.length?real:smp?CONFIG.sampleTestimonials:[];
+  if(!T.length)return UI.note("Approved student and parent testimonials will appear here.");
+  const fd=d=>{const x=new Date(d);return isNaN(x)?"":x.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})};
+  return (smp?`<div class="mb-8"></div>`:"")+
+  `<div class="grid gap-x-5 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">${T.map(t=>`<div class="rv relative pt-10"><div class="absolute left-1/2 top-0 z-10 grid h-20 w-20 -translate-x-1/2 place-items-center overflow-hidden rounded-full border-4 border-paper bg-orange-500 font-serif text-3xl text-white shadow-md">${t.photo?`<img loading="lazy" src="${esc(t.photo)}" alt="${esc(t.name)}" class="h-full w-full object-cover">`:esc(t.name.trim()[0]||"")}</div>
+  <figure class="h-full rounded-2xl border border-line bg-paper px-6 pb-7 pt-14 text-center shadow-lg shadow-orange-500/10"><h3 class="text-xl">${esc(t.name)}</h3><span class="mt-2 inline-block rounded-full bg-orange-600 px-3 py-1 text-xs font-medium text-white">${esc(t.course)}</span><p class="mt-2 text-xs text-muted">${fd(t.date)}</p><blockquote class="mt-4 text-[15px] text-muted">${esc(t.review)}</blockquote></figure></div>`).join("")}</div>`},
+ gallery:()=>CONFIG.gallery.length?`<div class="grid grid-cols-2 gap-3 md:grid-cols-4">${CONFIG.gallery.map(g=>`<button data-src="${esc(g.src)}" class="aspect-[4/3] overflow-hidden rounded-xl bg-soft"><img loading="lazy" src="${esc(g.src)}" alt="${esc(g.alt)}" class="h-full w-full object-cover transition duration-300 hover:scale-105"></button>`).join("")}</div>`:UI.ph("🖼️ Photos of classrooms, events and facilities will appear here with a click-to-enlarge viewer.","min-h-[160px]"),
+ info:()=>{const L=(l,v,h)=>`<p class="text-sm"><span class="font-semibold">${l}:</span> ${v?(h?`<a class="text-accent underline" href="${h}">${esc(v)}</a>`:`<span class="text-muted">${esc(v)}</span>`):`<span class="italic text-muted">to be added</span>`}</p>`;
+  return `<div class="space-y-3"><h3 class="text-2xl">${CONFIG.name}</h3>${L("Address",CONFIG.address)}${L("Phone",CONFIG.phone,tel&&"tel:"+tel)}${L("WhatsApp",CONFIG.whatsapp&&"Chat now",waUrl)}${L("Email",CONFIG.email,CONFIG.email&&"mailto:"+CONFIG.email)}${L("Working hours",CONFIG.hours)}</div>
+  <div class="mt-6">${CONFIG.mapEmbedUrl?`<iframe loading="lazy" title="Map" src="${esc(CONFIG.mapEmbedUrl)}" class="h-72 w-full rounded-2xl border border-line"></iframe>`:UI.ph("🗺️ Google Maps location will appear here once the map link is added.","h-72")}</div>`},
+ form:()=>{const f=(id,l,x="")=>`<div><label for="f-${id}" class="mb-1 block text-sm font-medium">${l}</label><input id="f-${id}" name="${id}" ${x} class="w-full rounded-xl border border-line bg-paper px-4 py-3 text-sm outline-none focus:border-orange-600 focus:ring-2 focus:ring-orange-500/30"><p class="err mt-1 min-h-[1em] text-xs text-red-600"></p></div>`;
+  return `<form data-form novalidate class="space-y-3 rounded-2xl border border-t-4 border-line border-t-orange-500 bg-paper p-6 shadow-xl shadow-orange-500/10"><h3 class="text-xl">Admission Enquiry</h3>
+  <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="absolute -left-[9999px]">
+  <div class="grid gap-3 sm:grid-cols-2">${f("student","Student Name *","required")}${f("parent","Parent Name *","required")}${f("mobile","Mobile Number *",'required type="tel" inputmode="numeric" placeholder="10-digit number"')}${f("cls","Class / Standard *","required")}</div>
+  <div><label class="mb-1 block text-sm font-medium">Course Interested In *</label><select name="course" required class="w-full rounded-xl border border-line bg-paper px-4 py-3 text-sm outline-none focus:border-orange-600"><option value="">Select a course</option>${CONFIG.courses.map(c=>`<option>${esc(c.name)}</option>`).join("")}</select><p class="err mt-1 min-h-[1em] text-xs text-red-600"></p></div>
+  <div><label class="mb-1 block text-sm font-medium">Message</label><textarea name="msg" rows="3" class="w-full rounded-xl border border-line bg-paper px-4 py-3 text-sm outline-none focus:border-orange-600"></textarea></div>
+  <button type="submit" class="w-full rounded-full bg-orange-600 hover:bg-orange-700 px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-500/30 transition hover:shadow-lg">Submit Enquiry</button><p role="status" class="status hidden rounded-xl bg-soft p-3 text-sm"></p></form>`},
+ enquire:()=>`<section id="enquire" class="g-hero py-16 md:py-24"><div class="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-2"><div><p class="eyebrow">Admissions</p><h2 class="mt-2 text-3xl md:text-4xl">Start your journey with us</h2><p class="mt-3 text-muted">Fill in the form and send your enquiry to the institute on WhatsApp.</p></div>${S.form()}</div></section>`
+};
+
+</script>
+<script>
+/* ══════ MODULE 6 · PAGES ══════ */
+const wrap=i=>`<div class="mx-auto max-w-6xl px-5 py-14">${i}</div>`;
+const Pages={
+ home:()=>S.hero()+S.why()+S.about()+S.courses(6)+UI.section("Faculty","Meet our teachers",S.faculty(6)+`<div class="mt-8">${UI.btn("View All Faculty","#faculty","outline")}</div>`)+UI.section("Results","Results &amp; Achievements",S.results(),true)+UI.section("Testimonials","What students &amp; parents say",S.testimonials())+UI.section("Gallery","Life at Sai Classes",S.gallery(),true)+S.enquire(),
+ about:()=>UI.pageHead("About Us")+wrap(UI.grid([["Introduction","Institute introduction to be supplied."],["Vision &amp; Mission","Vision and mission statements to be supplied."],["Teaching Methodology","Concept-based, student-focused teaching (details to be confirmed)."],["Educational Values","Discipline, integrity and academic excellence."],["Facilities","Facilities list to be supplied."],["Why Choose Us","Experienced faculty, personal attention, regular tests."]].map(a=>UI.card(`<h3 class="text-xl">${a[0]}</h3><p class="mt-2 text-[15px] text-muted">${a[1]}</p>`)).join(""))+`<div class="mt-6"></div>`),
+ courses:()=>UI.pageHead("Courses")+wrap(`<div class="mb-6"></div>`+UI.grid(CONFIG.courses.map(S.courseCard).join(""))),
+ faculty:()=>UI.pageHead("Faculty")+wrap(S.faculty()),
+ results:()=>UI.pageHead("Results &amp; Achievements")+wrap(S.results()),
+ gallery:()=>UI.pageHead("Gallery")+wrap(S.gallery()),
+ contact:()=>UI.pageHead("Contact Us")+wrap(`<div class="grid items-start gap-10 md:grid-cols-2"><div>${S.info()}</div>${S.form()}</div>`),
+ privacy:()=>UI.pageHead("Privacy Policy")+wrap(`<p class="mb-4 max-w-2xl text-muted">The enquiry form collects the student’s name, parent’s name, mobile number, class and message solely to respond to admission enquiries. Details are not shared with third parties.</p>${UI.note("Draft – to be reviewed and finalised by the institute before launch.")}`),
+ 404:()=>`<div class="mx-auto max-w-6xl px-5 py-28 text-center"><h1 class="text-5xl">404</h1><p class="mt-3 text-muted">The page you’re looking for doesn’t exist.</p><div class="mt-6">${UI.btn("Back to Home","#home")}</div></div>`
+};
+
+</script>
+<script>
+/* ══════ MODULE 7 · FEATURES (behaviour) ══════ */
+const Features={
+ form(){$$("[data-form]").forEach(f=>{if(Features.course)f.course.value=Features.course;f.addEventListener("submit",e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f)),st=$(".status",f);if(d.website)return;let ok=true;
+  $$("[required]",f).forEach(el=>{const v=el.value.trim(),er=el.parentElement.querySelector(".err");let m="";if(!v)m="Required";else if(el.name==="mobile"&&!/^(\+?91)?[6-9]\d{9}$/.test(v.replace(/[\s-]/g,"")))m="Enter a valid 10-digit mobile number";er.textContent=m;if(m)ok=false});
+  if(!ok)return;st.classList.remove("hidden");
+  if(!CONFIG.whatsapp){st.textContent="Enquiry could not be sent: the institute’s WhatsApp number has not been configured yet.";return}
+  const q=x=>encodeURIComponent(x),t=`Admission enquiry – ${CONFIG.name}\nStudent: ${d.student}\nParent: ${d.parent}\nMobile: ${d.mobile}\nClass: ${d.cls}\nCourse: ${d.course}\nMessage: ${d.msg||"-"}`;
+  st.textContent="Opening WhatsApp… your enquiry is sent once you press Send there.";window.open(`https://wa.me/${CONFIG.whatsapp}?text=${q(t)}`,"_blank","noopener")})})},
+ slider(){const s=$$(".slide");if(!s.length)return;let i=0;const show=n=>{i=n;s.forEach((e,k)=>e.classList.toggle("on",k===n));$$("[data-dot]").forEach((d,k)=>d.style.background=k===n?"#F97316":"")};show(0);$$("[data-dot]").forEach(d=>d.onclick=()=>show(+d.dataset.dot));clearInterval(Features.t);Features.t=setInterval(()=>show((i+1)%s.length),6000)},
+ reveal(){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("v");io.unobserve(x.target)}}),{threshold:.1});$$(".rv").forEach(r=>io.observe(r))},
+ contactLinks(){$$("[data-call]").forEach(a=>{if(tel)a.href="tel:"+tel});if(waUrl)$("#wa").href=waUrl},
+ lightbox(){const lb=$("#lb");document.addEventListener("click",e=>{const b=e.target.closest("[data-src]");if(b){$("img",lb).src=b.dataset.src;lb.classList.replace("hidden","grid")}else if(e.target.closest("#lb"))lb.classList.replace("grid","hidden");const c=e.target.closest("[data-course]");if(c)Features.course=c.dataset.course});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.replace("grid","hidden")})}
+};
+
+</script>
+<script>
+﻿/* ══════ MODULE 8 · ROUTER (hash-based) ══════ */
+function route(){
+ const h=location.hash.slice(1)||"home",sec=h==="enquire",p=sec?"home":Pages[h]?h:"404";
+ $("#app").innerHTML=`<div class="pg">${Pages[p]()}</div>`;
+ $("#menu").classList.add("hidden");$("#burger").setAttribute("aria-expanded","false");
+ $$('[data-nav]').forEach(a=>{const on=a.dataset.nav===p;a.classList.toggle("text-accent",on);a.classList.toggle("border-orange-500",on);a.classList.toggle("border-transparent",!on)});
+ document.title=p==="home"?"Sai Classes Amgaon – Quality Coaching Institute":p==="404"?"Page Not Found – Sai Classes Amgaon":`${p[0].toUpperCase()+p.slice(1)} – Sai Classes Amgaon`;
+ Features.form();Features.slider();Features.reveal();
+ if(sec)setTimeout(()=>$("#enquire").scrollIntoView(),30);else scrollTo(0,0)
+}
+$("#nav-root").innerHTML=Layout.navbar();$("#footer-root").innerHTML=Layout.footer();
+$("#burger").onclick=()=>{$("#menu").classList.toggle("hidden");$("#burger").setAttribute("aria-expanded",!$("#menu").classList.contains("hidden"))};
+Features.contactLinks();Features.lightbox();addEventListener("hashchange",route);route();
+
+</script>
+</body>
+</html>
