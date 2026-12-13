@@ -3,7 +3,7 @@ const CONFIG={
  name:"Sai Classes Amgaon",
  phone:"+91 9356796717",          // e.g. "+91 XXXXX XXXXX"
  whatsapp:"919356796717",       // digits with country code, e.g. "91XXXXXXXXXX"
- email:"saiclassesamg@gmail.com",address:"Sai Classes, Behind Khandelwal Jwellers Vasant Nagar Amgaon.",hours:"",mapEmbedUrl:"",
+ email:"saiclassesamg@gmail.com",address:"Sai Classes, Behind Khandelwal Jwellers Vasant Nagar Amgaon.",hours:"",mapEmbedUrl:"https://www.google.com/maps?q=Sai%20Classes%2C%20Behind%20Khandelwal%20Jwellers%2C%20Vasant%20Nagar%2C%20Amgaon&output=embed",
  social:[{name:"Instagram",url:"https://www.instagram.com/saiclassesamg?knvt=MTVuNGlhZnA2d2pxaA=="},{name:"Facebook",url:"https://www.facebook.com/share/1EatDCeCQ3/"}],         // [{name:"Instagram",url:"https://…"}]
  courses:[
   {"name": "11th + 12th Science", "cls": "State Board - 11th + 12th", "subjects": "Mathematics, Physics", "desc": "Complete Board preparation with important questions, practice papers and CET guidance."},
@@ -22,17 +22,17 @@ const CONFIG={
   {"name": "MHT-CET Crash Course", "cls": "Crash Course", "subjects": "Physics, Chemistry, Maths", "desc": "Fast-track MHT-CET preparation with important questions, mock tests and time management tricks."}
  ],
  faculty:[   // {name,subject,qualification,experience,bio?,photo?}
-  {"name": "Varun Agrawal", "subject": "Physics & Mathematics", "qualification": "M.Sc. (Physics), B.Ed.", "experience": "27 Years", "photo": "https://lh3.googleusercontent.com/d/1lnWydhYUFLajMdL2jZK5ypBEf-HFkghj"},
-  {"name": "Rajesh Katre", "subject": "Biology", "qualification": "M.Sc. (Botany), B.Ed.", "experience": "14 Years",  "photo": "https://lh3.googleusercontent.com/d/1wAyQoYb3Z8LRh0B_sX3CoVFsCA6moGje"},
-  {"name": "Sanjay Roy", "subject": "Chemistry", "qualification": "M.Sc., B.Ed., SET, Ph.D. (App.)", "experience": "14 Years", "photo": "https://lh3.googleusercontent.com/d/1kiYWmy2Ec1ui9LdzlruFZCRVCXjsY_bh"},
-  {"name": "Sneha Sevakram Patle", "subject": "English", "qualification": "B.Sc. Agriculture (Hons.), MBA (Finance & Business Analytics)", "experience": "4 Years"},
-  {"name": "Sudhanshu Arun Ther", "subject": "Mathematics", "qualification": "M.Sc. (Physics)", "experience": "1 Year"},
-  {"name": "Damini Harishkumar Patle", "subject": "Science", "qualification": "M.Sc. (Botany)", "experience": "2 Years"},
-  {"name": "Shital Noharsingh Maskare", "subject": "Mathematics", "qualification": "M.Sc. (Mathematics), B.Ed.", "experience": "4 Years"},
-  {"name": "Poornima Dahare", "subject": "Mathematics", "qualification": "B.Sc. (Mathematics), M.Sc. (Mathematics), B.Ed. (Mathematics)", "experience": "3 Years"},
-  {"name": "Arshi Ahemad Sheikh", "subject": "Social Studies & Science", "qualification": "B.Sc. Graduate", "experience": "2 Years"},
-  {"name": "Sudhir Upadhyay", "subject": "Mathematics", "qualification": "M.Sc. (Physics), B.Ed.", "experience": "8 Years"},
-  {"name": "Saurav Mahendra Rahulkar", "subject": "Science", "qualification": "B.Sc. (Physics, Chemistry & Mathematics)", "experience": "3 Years"}
+  {"name": "Varun Agrawal", "subject": "Physics & Mathematics", "qualification": "M.Sc. (Physics), B.Ed.", "experience": "27 Years", "photo": "assets/images/Varun Agrawal.jpg"},
+  {"name": "Rajesh Katre", "subject": "Biology", "qualification": "M.Sc. (Botany), B.Ed.", "experience": "14 Years",  "photo": "assets/images/Rajesh Katre.jpg"},
+  {"name": "Sanjay Roy", "subject": "Chemistry", "qualification": "M.Sc., B.Ed., SET, Ph.D. (App.)", "experience": "14 Years", "photo": "assets/images/Sanjay Roy.jpg"},
+  {"name": "Sneha Sevakram Patle", "subject": "English", "qualification": "B.Sc. Agriculture (Hons.), MBA (Finance & Business Analytics)", "experience": "4 Years", "photo": "assets/images/Sneha Sevakram Patle.jpg"},
+  {"name": "Sudhanshu Arun Ther", "subject": "Mathematics", "qualification": "M.Sc. (Physics)", "experience": "1 Year", "photo": "assets/images/Sudhanshu Arun Ther.jpg"},
+  {"name": "Damini Harishkumar Patle", "subject": "Science", "qualification": "M.Sc. (Botany)", "experience": "2 Years", "photo": "assets/images/Damini Harishkumar Patle.jpg"},
+  {"name": "Shital Noharsingh Maskare", "subject": "Mathematics", "qualification": "M.Sc. (Mathematics), B.Ed.", "experience": "4 Years", "photo": "assets/images/Shital Noharsingh Maskare.jpg"},
+  {"name": "Poornima Dahare", "subject": "Mathematics", "qualification": "B.Sc. (Mathematics), M.Sc. (Mathematics), B.Ed. (Mathematics)", "experience": "3 Years", "photo": "assets/images/Poornima Dahare.jpg"},
+  {"name": "Arshi Ahemad Sheikh", "subject": "Social Studies & Science", "qualification": "B.Sc. Graduate", "experience": "2 Years", "photo": "assets/images/Arshi Ahemad Sheikh.jpg"},
+  {"name": "Sudhir Upadhyay", "subject": "Mathematics", "qualification": "M.Sc. (Physics), B.Ed.", "experience": "8 Years", "photo": "assets/images/Sudhir Upadhyay.jpg"},
+  {"name": "Saurav Mahendra Rahulkar", "subject": "Science", "qualification": "B.Sc. (Physics, Chemistry & Mathematics)", "experience": "3 Years", "photo": "assets/images/Saurav Mahendra Rahulkar.jpg"}
  ],
  results:[],        // {title,detail} – verified only
  testimonials:[
