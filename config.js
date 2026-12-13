@@ -38,11 +38,12 @@ const CONFIG={
  testimonials:[],   // approved only: {name,course,date:"YYYY-MM-DD",review,photo?}
  showSample:true,   // TRUE = preview layout with the sample entries below. Set to false before launch.
  sampleTestimonials:[   // SAMPLE DATA ONLY – not genuine; delete once real testimonials are added
-  {"name": "Samagra", "course": "JEE Advanced Foundation", "date": "2026-08-14", "review": "The faculty explains complex Physics concepts from the ground up. Regular mock tests really helped improve my speed and accuracy.", "photo": ""},
-  {"name": "Deepesh", "course": "NEET UG Target Batch", "date": "2026-09-02", "review": "Great study material and doubt-clearing sessions. The Biology notes are concise and cover every detail needed for the exam.", "photo": ""},
-  {"name": "Krishna", "course": "UPSC CSE General Studies", "date": "2026-09-19", "review": "Structured mentorship and weekly answer-writing evaluations made a huge difference in my preparation strategy.", "photo": ""},
-  {"name": "Ashpreet", "course": "CAT Comprehensive", "date": "2026-10-05", "review": "Quantitative Aptitude shortcuts taught here saved me a lot of time during mocks. Very supportive teachers and a competitive peer group.", "photo": ""},
-  {"name": "Yash", "course": "GATE Computer Science", "date": "2026-11-11", "review": "Excellent coverage of core subjects like Algorithms and OS. The online test series interface is very close to the actual exam pattern.", "photo": ""}
+  {"name": "Prachi Bopche", "course": "12th Board", "date": "2025-08-14", "review": "Sai classes is the best class for education. In this class teacher teaches very best. Teacher cleared students all doubts and provide notes and various question papers. They take test also. Really Sai class is best.", "photo": ""},
+  {"name": "Khushbu Nagpure", "course": "10th CBSE", "date": "2026-09-02", "review": "My experience was very nice ! I liked the environment there and teachers who not only teach us but also guided us and share their knowledge and experience with us ! Overall it was nice experience!!!!", "photo": ""},
+  {"name": "Krishna Agrawal", "course": "10th CBSE", "date": "2019-05-06", "review": "My experience at Sai Coaching Classes has been extremely positive. I would highly recommend this coaching center to anyone looking to excel in their exams. The dedication and expertise of the faculty, combined with the supportive environment, make it an ideal place for students.", "photo": ""},
+  {"name": "Soham Matale", "course": "12th Board", "date": "2024-10-05", "review": "Classes on regular basis Syllabus completion on time, Regular minor and major test after chapter completion Overall, my experience of coaching classes has been a positive one. It has only helped me in my academics. Best for MH cet and boards preparation.", "photo": ""},
+  {"name": "Saksham Mendhe", "course": "12th Board", "date": "2026-11-11", "review": "SAI Classes results and student performances look very impressive. The teachers guidance, regular practice, and supportive environment help students achieve good marks. Especially for Maths and Physics, the coaching appears to be very effective. It can be a motivating institute for students who are willing to work hard.", "photo": ""},
+  {"name": "Meet Asati", "course": "10th CBSE", "date": "2024-12-10", "review": "Teaching is very good. Sir always focus on students study. Guide how to study effectively.", "photo": ""}
  ],
  gallery:[]         // {src,alt}
 };
