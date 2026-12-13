@@ -18,5 +18,10 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01e
 .eyebrow::before{content:"";width:2rem;height:3px;border-radius:2px;background:#F97316}
 .g-orange .eyebrow{color:#FFEDD5}.g-orange .eyebrow::before{background:#fff}
 .chip{position:absolute;display:grid;width:3.5rem;height:3.5rem;place-items:center;border-radius:1rem;background:#F97316;color:#fff;font:600 1.05rem Fraunces,Georgia,serif;box-shadow:0 8px 18px rgba(249,115,22,.35)}
+.responsive-card-grid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:1.25rem}
+@media (min-width:640px){.responsive-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.responsive-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1280px){.responsive-card-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.result-section h3{color:var(--ink)}
 .blink{background:#EA580C;color:#fff;animation:blink 1.2s steps(1) infinite}
 @keyframes blink{50%{background:#fff;color:#EA580C}}

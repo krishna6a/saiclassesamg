@@ -3,7 +3,7 @@ const CONFIG={
  name:"Sai Classes Amgaon",
  phone:"+91 9356796717",          // e.g. "+91 XXXXX XXXXX"
  whatsapp:"919356796717",       // digits with country code, e.g. "91XXXXXXXXXX"
- email:"saiclassesamg@gmail.com",address:"Sai Classes, Behind Khandelwal Jwellers Vasant Nagar Amgaon.",hours:"",mapEmbedUrl:"https://www.google.com/maps?q=Sai%20Classes%2C%20Behind%20Khandelwal%20Jwellers%2C%20Vasant%20Nagar%2C%20Amgaon&output=embed",
+ email:"saiclassesamg@gmail.com",address:"Sai Classes, Behind Khandelwal Jwellers Vasant Nagar Amgaon.",hours:"",mapEmbedUrl:"https://www.google.com/maps?q=Sai%20Classes%2C%20Behind%20Khandelwal%20Jwellers%2C%20Vasant%20Nagar%2C%20Amgaon&output=embed",mapUrl:"https://www.google.com/maps/search/?api=1&query=Sai%20Classes%2C%20Behind%20Khandelwal%20Jwellers%2C%20Vasant%20Nagar%2C%20Amgaon",
  social:[{name:"Instagram",url:"https://www.instagram.com/saiclassesamg?knvt=MTVuNGlhZnA2d2pxaA=="},{name:"Facebook",url:"https://www.facebook.com/share/1EatDCeCQ3/"}],         // [{name:"Instagram",url:"https://…"}]
  courses:[
   {"name": "11th + 12th Science", "cls": "State Board - 11th + 12th", "subjects": "Mathematics, Physics", "desc": "Complete Board preparation with important questions, practice papers and CET guidance."},
@@ -34,7 +34,21 @@ const CONFIG={
   {"name": "Sudhir Upadhyay", "subject": "Mathematics", "qualification": "M.Sc. (Physics), B.Ed.", "experience": "8 Years", "photo": "assets/images/Sudhir Upadhyay.jpg"},
   {"name": "Saurav Mahendra Rahulkar", "subject": "Science", "qualification": "B.Sc. (Physics, Chemistry & Mathematics)", "experience": "3 Years", "photo": "assets/images/Saurav Mahendra Rahulkar.jpg"}
  ],
- results:[],        // {title,detail} – verified only
+ resultSections:[
+  {"title":"Proud members of 100 marks club","students":[
+   {"name":"Roshni Agrawal","photo":"assets/images/RoshniAgrawal.jpg","details":{"Batch":"HSC 2018","Mathematics":"100/100"}},
+   {"name":"Diksha Agrawal","photo":"assets/images/DikshaAgrawal.jpg","details":{"Batch":"HSC 2018","Mathematics":"100/100"}},
+   {"name":"Pratima Dongarwar","photo":"assets/images/PratimaDongarwar.jpg","details":{"Batch":"HSC 2026","Mathematics":"100/100"}},
+   {"name":"Krishna Agrawal","photo":"assets/images/KrishnaAgrawal.jpg","details":{"Batch":"CBSE 10th 2019","Mathematics":"100/100"}},
+   {"name":"Anur Mohare","photo":"assets/images/AnurMohare.jpg","details":{"Batch":"CBSE 10th 2019","Mathematics":"100/100"}},
+   {"name":"Vatsal Gupta","photo":"assets/images/VatsalGupta.jpg","details":{"Batch":"CBSE 10th 2022","Mathematics":"100/100"}},
+   {"name":"Kartik Asati","photo":"assets/images/KartikAsati.jpg","details":{"Batch":"CBSE 10th 2022","Mathematics":"100/100"}}
+  ]},
+  {"title":"MHT-CET batch champions","students":[]},
+  {"title":"Class 4th scholarship star - selected with flying colours","students":[]},
+  {"title":"CBSE 10th 2026 result","students":[]},
+  {"title":"HSC 2026 result","students":[]}
+ ],
  testimonials:[
   {"name": "Samagra", "course": "JEE Advanced Foundation", "date": "2026-08-14", "review": "The faculty explains complex Physics concepts from the ground up. Regular mock tests really helped improve my speed and accuracy.", "photo": ""},
   {"name": "Deepesh", "course": "NEET UG Target Batch", "date": "2026-09-02", "review": "Great study material and doubt-clearing sessions. The Biology notes are concise and cover every detail needed for the exam.", "photo": ""},

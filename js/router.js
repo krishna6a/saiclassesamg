@@ -11,3 +11,5 @@ function route(){
 $("#nav-root").innerHTML=Layout.navbar();$("#footer-root").innerHTML=Layout.footer();
 $("#burger").onclick=()=>{$("#menu").classList.toggle("hidden");$("#burger").setAttribute("aria-expanded",!$("#menu").classList.contains("hidden"))};
 Features.contactLinks();Features.lightbox();addEventListener("hashchange",route);route();
+let responsiveRouteTimer;
+addEventListener("resize",()=>{clearTimeout(responsiveRouteTimer);responsiveRouteTimer=setTimeout(()=>{const h=location.hash.slice(1)||"home";if(h==="home")route()},150)});

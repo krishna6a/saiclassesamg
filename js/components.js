@@ -7,5 +7,6 @@ const UI={
  ph:(t,x="")=>`<div role="img" aria-label="${esc(t)}" class="grid place-items-center rounded-3xl border border-dashed border-orange-500/50 bg-soft p-6 text-center text-[15px] text-muted ${x}">${t}</div>`,
  section:(eyebrow,title,inner,alt=false,id="")=>`<section ${id?`id="${id}"`:""} class="${alt?"g-soft":""} py-16 md:py-24"><div class="mx-auto max-w-6xl px-5"><p class="eyebrow">${eyebrow}</p><h2 class="mt-2 mb-10 text-3xl md:text-4xl">${title}</h2>${inner}</div></section>`,
  grid:i=>`<div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">${i}</div>`,
+ responsiveGrid:i=>`<div class="responsive-card-grid">${i}</div>`,
  pageHead:t=>`<div class="g-orange text-white"><div class="mx-auto max-w-6xl px-5 py-5"><p class="eyebrow">Sai Classes Amgaon</p><h1 class="mt-2 text-4xl text-white md:text-5xl">${t}</h1></div></div>`
 };
